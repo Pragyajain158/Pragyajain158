@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I am Pragya Jain!
 
-<!--
-**Pragyajain158/Pragyajain158** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- B.Tech CSE Student at K.R. Mangalam University, Gurugram
+- Aspiring Cybersecurity Professional
+- Currently learning Linux, Networking, Python and Git/GitHub
+- Interested in Cybersecurity and Technology
 
-Here are some ideas to get you started:
+## Technical Skills
+- Programming: Python (Beginner)
+- Tools: Git, GitHub, VS Code
+- Concepts: Linux, Networking, Cybersecurity
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+- CSE103 Lab — LAB 3
+
+## Currently Working On
+- Learning programming and cybersecurity fundamentals
+- Building practical projects
+
+## Connect With Me
+- GitHub: https://github.com/Pragyajain158
